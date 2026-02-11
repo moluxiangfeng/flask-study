@@ -1,0 +1,4 @@
+#所有配置项必须是大写的
+SECRET_KEY = '123456'
+SQLALCHEMY_DATABASE_URI = "sqlite:///test.db"
+SQLALCHEMY_TRACK_MODIFICATIONS = False

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %}111</title>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">首页</a></li>
+            <li><a href="{{ url_for('login') }}">登录</a></li>
+            <li><a href="{{ url_for('register') }}">注册</a></li>
+            <li><a href="{{ url_for('list') }}">列表</a></li>
+            <li><a href="{{ url_for('detail') }}">详情</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        {% block main %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My Website. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:contact@example.com">contact@example.com</a></p>
+    </footer>
+</body>
+</html>

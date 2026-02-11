@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>体育运动列表</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>运动名称</th>
+            <th>起源国家</th>
+            <th>流行度</th>
+        </tr>
+        {% for sport in sports %}
+        <tr>
+            <td>{{ sport.name }}</td>
+            <td>{{ sport.origin }}</td>
+            <td>{{ sport.popularity }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
