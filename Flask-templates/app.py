@@ -62,5 +62,14 @@ def list():
 def detail():
     return render_template('base/detail.html')
 
+
+@app.route('/base/static')
+def template_static():
+    return render_template('base/static.html')
+
+@app.route('/template/base')
+def template_base():
+    return render_template('base/static.html')
+
 if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    app.run(debug=True, host='0.0.0.0', port=5001)
